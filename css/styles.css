@@ -11,3 +11,16 @@ footer{padding:54px 0 34px}.footer-inner{display:grid;grid-template-columns:1fr 
 @media(max-width:720px){.container,.hero-inner{width:min(calc(100% - 28px),var(--max))}.nav-toggle{display:block}.nav-links{display:none;position:absolute;inset:100% 0 auto;padding:20px;flex-direction:column;background:rgba(5,8,22,.98);border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.hero{min-height:650px;padding-bottom:65px}.hero-backdrop{background-position:58% center}.section-heading{display:block}.section-heading>p{margin-top:18px}.project-card{grid-template-columns:1fr}.project-art{aspect-ratio:3/4;min-height:0}.project-body{padding:25px 22px}.updates-layout{grid-template-columns:1fr}.updates-intro{position:static}.footer-inner{grid-template-columns:1fr}.footer-links{flex-wrap:wrap}.footer-inner small{grid-column:auto}}
 @media(max-width:440px){.hero h1{font-size:2.7rem}.hero-inner{padding:26px 22px}.project-title-row{display:block}.project-title-row .status{display:inline-block;margin-top:10px}.update-item{grid-template-columns:1fr}.update-date{text-align:left}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important}}
+
+/* Upcoming releases: full posters, with all copy outside the artwork. */
+.updates-content{min-width:0}
+.coming-next{margin-bottom:40px}
+.coming-next>h3{margin:0 0 20px;font-size:1.05rem}
+.upcoming-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.upcoming-card{min-width:0;align-self:start;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.upcoming-card>img{display:block;width:100%;height:auto;object-fit:contain;border-radius:15px 15px 0 0}
+.upcoming-details{padding:20px}
+.upcoming-details h4{margin:8px 0;font-family:Inter,system-ui,sans-serif;font-size:1.05rem;line-height:1.4;overflow-wrap:anywhere}
+.upcoming-details p{margin:0;color:var(--muted);font-size:.88rem}
+.upcoming-details .upcoming-note{margin-top:12px;font-size:.78rem}
+@media(max-width:600px){.upcoming-grid{grid-template-columns:1fr;gap:24px}}
